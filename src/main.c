@@ -95,7 +95,7 @@ int main(int argc, char **argv)
                 goto exit;
             }
         
-            #define MIN_DEV_ATTEST_DATA_LEN 272U
+            #define MIN_DEV_ATTEST_DATA_LEN 368U
             size_t dev_attest_data_len = MIN_DEV_ATTEST_DATA_LEN;
             unsigned char out_dev_attest_data[MIN_DEV_ATTEST_DATA_LEN];
 

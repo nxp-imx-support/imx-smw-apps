@@ -1,4 +1,3 @@
-
 # SMW Middleware Application
 
 This project demonstrates how to use the Security Middleware (SMW) Library to perform secure operations such as cryptographic functions, key management, and device management using SMW or PSA APIs.
@@ -11,7 +10,7 @@ This project demonstrates how to use the Security Middleware (SMW) Library to pe
 ## Requirements
 - Yocto build environment
 - NXP SMW Library (Release 5.0 or later)
-- C compiler (e.g., GCC)
+- AARCH64 compiler
 - Linux-based development environment
 
 ## Build Instructions
@@ -23,7 +22,7 @@ cmake .. -DCMAKE_TOOLCHAIN_FILE=../aarch64_toolchain.cmake -DCROSS_COMPILE=<aarc
 
 ## Run the Application
 ```bash
-./imx-smw-apps
+./imx-smw-app
 ```
 
 ## API References
