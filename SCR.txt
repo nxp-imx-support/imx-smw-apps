@@ -1,0 +1,19 @@
+NXP Software Content Register
+
+Release: i.MX SMW Reference Applications
+Outgoing License: LA_OPT_Online Code Hosting NXP_Software_License - v1.3 December 2024
+License File: LICENSE.txt                                                                                                                                
+
+--------------- THIS PACKAGE ---------------
+
+Package:                     imx-smw-apps
+Version:                     v1.0.0
+Date:                        September 2025
+Outgoing License:            BSD-3-Clause
+License File:                LICENSE.txt
+Type of content:             Source code
+Description and comments:    SMW Reference Applications
+Release Location:            https://github.com/nxp-imx-support/imx-smw-apps/
+Origin:                      NXP (BSD-3-Clause)
+
+--------------------------------------------
